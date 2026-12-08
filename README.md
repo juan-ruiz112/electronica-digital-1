@@ -9,7 +9,15 @@ Cada carpeta corresponde a un proyecto o práctica y tiene su propio README, que
 | Carpeta | Descripción |
 |---------|-------------|
 | [`clases-docente/`](clases-docente) | Códigos hechos en clase por el docente (C01–C10): lógica combinacional, sumador, contadores y la misma máquina de estados implementada de cinco formas |
-| _(proyectos propios: se irán agregando)_ | |
+
+### Proyectos propios
+
+| Carpeta | Descripción |
+|---------|-------------|
+| [`proyectos/calculadora-procesador-aritmetico/`](proyectos/calculadora-procesador-aritmetico) | Práctica de laboratorio: seis operandos de 7 bits, operación elegida comparando E y F, todo con sumadores y compuertas (sin `+`, `-`, `*`), resultado con signo en 6 displays |
+| [`proyectos/maquina-estados-6-estados/`](proyectos/maquina-estados-6-estados) | Una máquina de 6 estados (INICIO, PREPARADO, …, ERROR) implementada con flip-flops D, JK, T y en VHDL |
+| [`proyectos/generador-secuencias-leds/`](proyectos/generador-secuencias-leds) | Dos animaciones de LEDs en ROM; una máquina de estados las copia a RAM y las muestra |
+| [`proyectos/parcial-rom-ram-operaciones/`](proyectos/parcial-rom-ram-operaciones) | Parcial: 16 parejas de números y sus operaciones en ROM, resultados en RAM, mostrados en LEDs y displays |
 
 ## Herramientas
 

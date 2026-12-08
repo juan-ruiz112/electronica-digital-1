@@ -30,3 +30,8 @@ transcript
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---- Archivos de programación y respaldos ----
+*.sof
+*.cdf
+*.bak
