@@ -4,11 +4,12 @@ Proyectos y prácticas de la asignatura **Electrónica Digital I** (UPTC), desar
 
 Cada carpeta corresponde a un proyecto o práctica y tiene su propio README, que explica qué hace cada archivo, por qué se diseñó así y cómo se conectan las partes entre sí.
 
-## Proyectos
+## Contenido
 
 | Carpeta | Descripción |
 |---------|-------------|
-| _(se irán agregando)_ | |
+| [`clases-docente/`](clases-docente) | Códigos hechos en clase por el docente (C01–C10): lógica combinacional, sumador, contadores y la misma máquina de estados implementada de cinco formas |
+| _(proyectos propios: se irán agregando)_ | |
 
 ## Herramientas
 
