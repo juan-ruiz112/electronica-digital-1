@@ -1,0 +1,32 @@
+# ---- Quartus II: carpetas que se generan al compilar ----
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+
+# ---- Quartus II: archivos temporales y reportes ----
+*.qws
+*.qdf
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sld
+*.qarlog
+*.pof
+
+# ---- ModelSim ----
+work/
+transcript
+*.wlf
+
+# ---- Sistema operativo ----
+.DS_Store
+Thumbs.db
+desktop.ini

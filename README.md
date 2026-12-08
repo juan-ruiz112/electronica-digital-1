@@ -1,0 +1,28 @@
+# Electrónica Digital I
+
+Proyectos y prácticas de la asignatura **Electrónica Digital I** (UPTC), desarrollados en **VHDL** con **Quartus II** e implementados en la tarjeta FPGA **Altera DE1 (Cyclone II)**.
+
+Cada carpeta corresponde a un proyecto o práctica y tiene su propio README, que explica qué hace cada archivo, por qué se diseñó así y cómo se conectan las partes entre sí.
+
+## Proyectos
+
+| Carpeta | Descripción |
+|---------|-------------|
+| _(se irán agregando)_ | |
+
+## Herramientas
+
+- **Lenguaje:** VHDL
+- **Entorno:** Intel/Altera Quartus II
+- **Tarjeta:** Altera DE1 (FPGA Cyclone II)
+
+## Cómo abrir un proyecto
+
+1. Descarga o clona el repositorio.
+2. En Quartus II, abre el archivo `.qpf` que está dentro de la carpeta del proyecto.
+3. Compila (`Processing > Start Compilation`). Las carpetas `db/`, `incremental_db/` y `output_files/` se generan al compilar, por eso no están en el repositorio.
+4. Programa la tarjeta con `Tools > Programmer` usando el archivo `.sof` generado en `output_files/`.
+
+## Autor
+
+Juan Camilo Ruiz Hernández
